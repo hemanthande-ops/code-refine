@@ -1,0 +1,5 @@
+{
+  "name": "Copy of CodeRefine - AI Code Review Engine",
+  "description": "A powerful generative AI engine that reviews code for issues, suggests optimizations, and provides an overall quality score with refactored code outputs.",
+  "requestFramePermissions": []
+}
